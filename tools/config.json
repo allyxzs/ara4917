@@ -1,0 +1,33 @@
+{
+ "n": 4917,
+ "name": "Home Ergonomics Chronicler",
+ "function": "home ergonomics chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ff6e6e",
+ "layout": "shelf",
+ "port": 49170,
+ "defaults": [
+  30.0,
+  7.5,
+  3.0,
+  9.0
+ ],
+ "result": [
+  22.5,
+  2.5,
+  30.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (ergonomic adjustments)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M40 18 v44 h34 M40 62 h44 M52 62 v22 M84 62 v22 M40 98 h52\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"18\" r=\"7\" fill=\"#ff6e6e\"/></svg>"
+}
