@@ -1,0 +1,10 @@
+name: ara4917
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Ergonomics Chronicler — home ergonomics chronicler with timeline, milestones, notes and retrospective (ARA 4917, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4917:
+    main: src/main.cr
